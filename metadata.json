@@ -1,0 +1,6 @@
+{
+  "name": "Class9 Free Study Hub",
+  "description": "Free CBSE Class 9 offline-first study app with notes, MCQs, and textbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
